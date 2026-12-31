@@ -6,12 +6,12 @@
 
 免费、没有广告的安卓漫画阅读器
 
-[**下载安装包**](https://github.com/zzhuxiaojun-glitch/LightReader-Android/releases)
+[**下载安装包**](https://github.com/yoyo-owl/LightReader-Android/releases)
 
 </div>
 
 > 现在是**测试版**：日常看漫画可以用，但新功能还在陆续试，可能有小问题。遇到了欢迎到
-> [Issues](https://github.com/zzhuxiaojun-glitch/LightReader-Android/issues) 说一声。
+> [Issues](https://github.com/yoyo-owl/LightReader-Android/issues) 说一声。
 >
 > 这个仓库只放安装包和介绍，不放源码。
 
@@ -52,7 +52,7 @@
 
 需要**安卓 7.0 以上、64 位（arm64）** 的手机或平板。
 
-1. 到[下载页](https://github.com/zzhuxiaojun-glitch/LightReader-Android/releases)点最新版本，下载结尾是 `.apk` 的文件。
+1. 到[下载页](https://github.com/yoyo-owl/LightReader-Android/releases)点最新版本，下载结尾是 `.apk` 的文件。
 2. 点开下载好的文件。手机提示「不允许安装未知来源的应用」时，按提示给浏览器或文件管理器打开这项权限。
 3. 有的手机会再弹安全提醒，因为它不是从应用商店来的，确认后继续安装。
 
